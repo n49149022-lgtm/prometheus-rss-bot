@@ -28,7 +28,8 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-bot = TeleBot(BOT_TOKEN, none_mode="ignore")
+# ✅ ИСПРАВЛЕННАЯ СТРОКА (убран none_mode)
+bot = TeleBot(BOT_TOKEN)
 
 # --- ФУНКЦИИ ---
 
